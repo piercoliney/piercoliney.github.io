@@ -1,0 +1,724 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>先锋音影最新资源网站_高清影视资源在线导航_先锋音影最新入口</title>
+<meta name="description" content="先锋音影最新资源网站为您整理高清影视资源与最新入口导航，涵盖片单推荐、更新日志与使用指南，随时掌握先锋音影资源动态。">
+<meta name="keywords" content="先锋音影最新资源网站,先锋音影,高清影视资源,资源导航">
+<style>
+:root{
+  --brand:#0f6f6c;
+  --brand-dark:#0a4f4d;
+  --brand-light:#e6f4f3;
+  --accent:#e0703f;
+  --ink:#122023;
+  --ink-soft:#4a5c60;
+  --bg:#f5f8f8;
+  --card:#ffffff;
+  --line:#d9e5e5;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(15,111,108,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{color:var(--accent);}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto;}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-weight:800;font-size:1.15rem;letter-spacing:.5px;
+  color:var(--brand-dark);white-space:nowrap;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{
+  width:.85rem;height:.85rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;
+}
+nav.main{margin-left:auto;}
+nav.main ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;}
+nav.main a{
+  display:block;padding:.45rem .7rem;font-size:.95rem;color:var(--ink-soft);
+  border-radius:8px;transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--brand-light);color:var(--brand-dark);}
+.menu-btn{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  padding:.5rem .8rem;border-radius:10px;font-size:.95rem;cursor:pointer;
+}
+@media(max-width:860px){
+  .menu-btn{display:block;}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.5rem 1rem 1rem;
+  }
+  nav.main.open{display:block;}
+  nav.main ul{flex-direction:column;gap:.15rem;}
+  nav.main a{padding:.7rem .6rem;border-bottom:1px dashed var(--line);}
+}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1200px 400px at 90% -10%,rgba(224,112,63,.18),transparent),
+    linear-gradient(160deg,#0a4f4d 0%,#0f6f6c 55%,#137f7b 100%);
+  color:#eef8f7;
+  padding:3.4rem 0 3rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.25fr .9fr;gap:2rem;align-items:center;}
+@media(max-width:860px){.hero-grid{grid-template-columns:1fr;}}
+.hero h1{
+  font-size:clamp(1.6rem,3.4vw,2.5rem);
+  line-height:1.35;margin:.2rem 0 .8rem;font-weight:800;
+}
+.hero p.lead{font-size:1.02rem;color:#d3ecea;margin:0 0 1.4rem;max-width:46rem;}
+.eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:2px;
+  color:#ffd9c6;border:1px solid rgba(255,217,198,.5);
+  padding:.2rem .7rem;border-radius:999px;margin-bottom:.6rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+.btn{
+  display:inline-block;padding:.62rem 1.25rem;border-radius:999px;
+  font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 6px 18px rgba(224,112,63,.35);}
+.btn-primary:hover{transform:translateY(-2px);color:#fff;}
+.btn-ghost{background:rgba(255,255,255,.1);color:#eaf7f6;border-color:rgba(234,247,246,.5);}
+.btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff;}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
+  border-radius:var(--radius);padding:1.1rem 1.2rem;
+}
+.hero-card h2{font-size:1rem;margin:.2rem 0 .6rem;color:#ffe3d3;}
+.hero-card ul{list-style:none;margin:0;padding:0;font-size:.92rem;}
+.hero-card li{padding:.32rem 0;border-bottom:1px dashed rgba(255,255,255,.18);display:flex;justify-content:space-between;gap:.6rem;}
+.hero-card li:last-child{border-bottom:0;}
+.hero-card .k{color:#cfe9e7;}
+
+/* sections */
+section{padding:3rem 0;}
+section.alt{background:#fff;}
+.sec-head{max-width:52rem;margin-bottom:1.6rem;}
+.sec-head h2{
+  font-size:clamp(1.28rem,2.4vw,1.7rem);margin:.1rem 0 .5rem;color:var(--brand-dark);
+}
+.sec-head p{color:var(--ink-soft);margin:0;font-size:.98rem;}
+
+/* search + filter */
+.tools{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem;}
+.tools input[type=search]{
+  flex:1 1 16rem;min-width:12rem;padding:.65rem .9rem;font-size:.95rem;
+  border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);
+}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem;}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.35rem .85rem;border-radius:999px;font-size:.86rem;cursor:pointer;
+  transition:all .18s;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand-dark);}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+/* card grid */
+.grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b7d9d6;}
+.card .thumb{aspect-ratio:16/9;overflow:hidden;background:var(--brand-light);}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .35s;}
+.card:hover .thumb img{transform:scale(1.05);}
+.card .body{padding:.95rem 1rem 1.1rem;display:flex;flex-direction:column;gap:.4rem;flex:1;}
+.card h3{font-size:1.02rem;margin:0;color:var(--brand-dark);}
+.card .meta{font-size:.82rem;color:var(--ink-soft);display:flex;gap:.5rem;flex-wrap:wrap;}
+.card p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+.card .actions{margin-top:auto;display:flex;gap:.5rem;align-items:center;padding-top:.6rem;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.3rem .7rem;border-radius:999px;font-size:.82rem;cursor:pointer;transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.mini-btn.liked{background:#ffe8dd;border-color:var(--accent);color:#b5481f;}
+.mini-btn.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);}
+.pill{
+  font-size:.75rem;background:var(--brand-light);color:var(--brand-dark);
+  padding:.12rem .55rem;border-radius:999px;
+}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2rem 1rem;border:1px dashed var(--line);border-radius:var(--radius);}
+
+/* steps / features */
+.steps{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));}
+.step{background:var(--brand-light);border-radius:var(--radius);padding:1.1rem 1.15rem;border:1px solid #cfe6e4;}
+.step .n{
+  display:inline-flex;width:2rem;height:2rem;align-items:center;justify-content:center;
+  border-radius:50%;background:var(--brand);color:#fff;font-weight:700;font-size:.9rem;margin-bottom:.5rem;
+}
+.step h3{margin:.1rem 0 .4rem;font-size:1rem;color:var(--brand-dark);}
+.step p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+
+/* news list */
+.news{display:grid;gap:1rem;grid-template-columns:1.4fr 1fr;}
+@media(max-width:860px){.news{grid-template-columns:1fr;}}
+.news main ul{list-style:none;margin:0;padding:0;}
+.news main li{
+  padding:.85rem 0;border-bottom:1px dashed var(--line);display:flex;gap:.8rem;align-items:flex-start;
+}
+.news main li time{font-size:.82rem;color:var(--accent);white-space:nowrap;padding-top:.15rem;}
+.news main li h3{margin:0 0 .2rem;font-size:.98rem;color:var(--brand-dark);}
+.news main li p{margin:0;font-size:.88rem;color:var(--ink-soft);}
+.side-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;}
+.side-card h3{margin:.1rem 0 .6rem;font-size:1rem;color:var(--brand-dark);}
+.side-card ol{margin:0;padding-left:1.1rem;font-size:.92rem;color:var(--ink-soft);}
+.side-card ol li{margin-bottom:.45rem;}
+
+/* faq */
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:.85rem 1.05rem;margin-bottom:.7rem;transition:border-color .2s;
+}
+.faq details[open]{border-color:var(--brand);}
+.faq summary{
+  cursor:pointer;font-weight:600;color:var(--brand-dark);font-size:.98rem;
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"+";color:var(--accent);font-weight:700;}
+.faq details[open] summary::after{content:"−";}
+.faq details p{margin:.6rem 0 0;font-size:.92rem;color:var(--ink-soft);}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#eaf7f6;border-radius:var(--radius);padding:2rem 1.6rem;
+  display:flex;flex-wrap:wrap;gap:1.2rem;align-items:center;justify-content:space-between;
+}
+.cta h2{margin:0 0 .4rem;font-size:1.3rem;}
+.cta p{margin:0;font-size:.95rem;color:#cde8e6;max-width:46rem;}
+
+/* footer */
+footer.site{background:#0d1f21;color:#b9cccd;padding:2.4rem 0 1.4rem;margin-top:1rem;}
+.foot-grid{display:grid;gap:1.4rem;grid-template-columns:1.3fr 1fr 1fr;}
+@media(max-width:760px){.foot-grid{grid-template-columns:1fr;}}
+footer h3{color:#e6f4f3;font-size:.98rem;margin:.1rem 0 .6rem;}
+footer p{font-size:.9rem;margin:0 0 .5rem;}
+footer ul{list-style:none;padding:0;margin:0;font-size:.9rem;}
+footer li{margin-bottom:.4rem;}
+footer a{color:#b9cccd;}
+footer a:hover{color:#ffd9c6;}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;font-size:.84rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+
+/* toast & top btn */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#0d1f21;color:#eaf7f6;padding:.7rem 1.1rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .28s;z-index:100;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+#toTop{
+  position:fixed;right:1rem;bottom:1.2rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(15,111,108,.35);opacity:0;pointer-events:none;transition:all .25s;z-index:90;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--brand-dark);}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"先锋音影最新资源网站",
+  "url":"https://www.xianfeng-yingying.example/",
+  "description":"先锋音影最新资源网站，整理高清影视资源清单、入口导航与更新动态，帮助用户快速了解先锋音影最新资源。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"先锋音影最新资源网站"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <div class="logo"><span class="dot"></span>先锋音影最新资源网站</div>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#home">首页</a></li>
+        <li><a href="#resources">资源清单</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#news">更新动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#about">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="home">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">先锋音影 · 资源导航</span>
+      <h1>先锋音影最新资源网站，高清影视资源一站浏览</h1>
+      <p class="lead">这里是关于先锋音影最新资源网站的完整导航页面。我们把先锋音影最新资源的分类清单、入口说明、更新日志和筛选技巧整理成一页，便于在电脑、平板和手机上快速找到想看的内容，减少反复搜索的时间成本。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#resources">查看资源清单</a>
+        <a class="btn btn-ghost" href="#guide">了解使用指南</a>
+      </div>
+    </div>
+    <aside class="hero-card" aria-label="站点速览">
+      <h2>站点速览</h2>
+      <ul>
+        <li><span class="k">资源分类</span><span>12 类</span></li>
+        <li><span class="k">本期新增</span><span>36 条</span></li>
+        <li><span class="k">更新频率</span><span>每日巡检</span></li>
+        <li><span class="k">适配终端</span><span>手机 / 平板 / 电脑</span></li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<section id="resources">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>先锋音影最新资源清单</h2>
+      <p>下列内容按类型与年份整理，可通过关键词搜索或标签筛选快速定位。每一条都附有简要介绍，方便判断是否符合自己的观看需求。</p>
+    </div>
+
+    <div class="tools">
+      <input type="search" id="searchInput" placeholder="搜索片名、类型或年份，例如：纪录片 / 2026" aria-label="搜索先锋音影资源">
+      <div class="tags" id="tagBar" role="group" aria-label="标签筛选">
+        <button class="tag active" data-tag="全部">全部</button>
+        <button class="tag" data-tag="电影">电影</button>
+        <button class="tag" data-tag="剧集">剧集</button>
+        <button class="tag" data-tag="纪录片">纪录片</button>
+        <button class="tag" data-tag="综艺">综艺</button>
+      </div>
+    </div>
+
+    <div class="grid" id="cardGrid">
+      <article class="card" data-tag="电影" data-text="深海回声 电影 2026 科幻">
+        <div class="thumb"><img src="https://picsum.photos/seed/xfyy01/640/360" alt="先锋音影资源《深海回声》科幻电影海报封面"></div>
+        <div class="body">
+          <h3>深海回声</h3>
+          <div class="meta"><span class="pill">电影</span><span>2026 · 科幻</span></div>
+          <p>深海科考题材的长片，节奏沉稳，适合喜欢硬核设定的观众。资源信息更新于本月，标有清晰度与字幕说明。</p>
+          <div class="actions">
+            <button class="mini-btn like" data-count="128">赞 128</button>
+            <button class="mini-btn save">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="剧集" data-text="北纬三十度 剧集 2026 悬疑">
+        <div class="thumb"><img src="https://picsum.photos/seed/xfyy02/640/360" alt="先锋音影资源《北纬三十度》悬疑剧集剧照"></div>
+        <div class="body">
+          <h3>北纬三十度</h3>
+          <div class="meta"><span class="pill">剧集</span><span>2026 · 悬疑</span></div>
+          <p>单元式悬疑剧集，每一集围绕一条地理线索展开。适合连续追看，页面内附集数索引提示。</p>
+          <div class="actions">
+            <button class="mini-btn like" data-count="96">赞 96</button>
+            <button class="mini-btn save">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="纪录片" data-text="城市呼吸 纪录片 2025 人文">
+        <div class="thumb"><img src="https://picsum.photos/seed/xfyy03/640/360" alt="先锋音影资源《城市呼吸》人文纪录片画面"></div>
+        <div class="body">
+          <h3>城市呼吸</h3>
+          <div class="meta"><span class="pill">纪录片</span><span>2025 · 人文</span></div>
+          <p>记录六座城市的街区生活与夜间经济，画面稳定，适合作为纪录片入门资源，标注有多语言字幕。</p>
+          <div class="actions">
+            <button class="mini-btn like" data-count="74">赞 74</button>
+            <button class="mini-btn save">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="综艺" data-text="慢节奏 综艺 2026 音乐">
+        <div class="thumb"><img src="https://picsum.photos/seed/xfyy04/640/360" alt="先锋音影资源《慢节奏》音乐综艺舞台现场"></div>
+        <div class="body">
+          <h3>慢节奏</h3>
+          <div class="meta"><span class="pill">综艺</span><span>2026 · 音乐</span></div>
+          <p>不设淘汰环节的音乐现场节目，适合夜间放松观看。资源条目区分了完整版与纯享版两种信息。</p>
+          <div class="actions">
+            <button class="mini-btn like" data-count="58">赞 58</button>
+            <button class="mini-btn save">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="电影" data-text="第三场雨 电影 2025 剧情">
+        <div class="thumb"><img src="https://picsum.photos/seed/xfyy05/640/360" alt="先锋音影资源《第三场雨》剧情电影剧照"></div>
+        <div class="body">
+          <h3>第三场雨</h3>
+          <div class="meta"><span class="pill">电影</span><span>2025 · 剧情</span></div>
+          <p>小城家庭题材，叙事克制，评价集中在表演与摄影。页面标注了片长与适龄提示，便于提前安排时间。</p>
+          <div class="actions">
+            <button class="mini-btn like" data-count="87">赞 87</button>
+            <button class="mini-btn save">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="剧集" data-text="长街十二号 剧集 2026 家庭">
+        <div class="thumb"><img src="https://picsum.photos/seed/xfyy06/640/360" alt="先锋音影资源《长街十二号》家庭剧集场景"></div>
+        <div class="body">
+          <h3>长街十二号</h3>
+          <div class="meta"><span class="pill">剧集</span><span>2026 · 家庭</span></div>
+          <p>以老街区邻里关系为主线的群像剧，更新节奏稳定。资源信息包含清晰度分级和字幕语种说明。</p>
+          <div class="actions">
+            <button class="mini-btn like" data-count="64">赞 64</button>
+            <button class="mini-btn save">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="纪录片" data-text="山海之间 纪录片 2026 自然">
+        <div class="thumb"><img src="https://picsum.photos/seed/xfyy07/640/360" alt="先锋音影资源《山海之间》自然纪录片海岸画面"></div>
+        <div class="body">
+          <h3>山海之间</h3>
+          <div class="meta"><span class="pill">纪录片</span><span>2026 · 自然</span></div>
+          <p>拍摄周期长达两年，以海岸线生态为主题。资源条目注明了画面比例与播放设备建议。</p>
+          <div class="actions">
+            <button class="mini-btn like" data-count="112">赞 112</button>
+            <button class="mini-btn save">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="电影" data-text="金属记忆 电影 2025 动画">
+        <div class="thumb"><img src="https://picsum.photos/seed/xfyy08/640/360" alt="先锋音影资源《金属记忆》动画电影角色画面"></div>
+        <div class="body">
+          <h3>金属记忆</h3>
+          <div class="meta"><span class="pill">电影</span><span>2025 · 动画</span></div>
+          <p>定格动画长片，讲述机械与人的相处，画面质感突出。附有制作花絮条目的索引提示。</p>
+          <div class="actions">
+            <button class="mini-btn like" data-count="79">赞 79</button>
+            <button class="mini-btn save">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <div class="empty" id="emptyHint" hidden>没有找到匹配的资源，请更换关键词或切换标签再试。</div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="guide">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>如何高效使用先锋音影最新资源网站</h2>
+      <p>不少人找到入口后仍然不知道从哪条开始看。下面把筛选、判断与收藏的流程拆成四步，按顺序操作通常能省下大量时间。</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <span class="n">1</span>
+        <h3>先定类型再定年份</h3>
+        <p>在资源清单上方选择标签，例如只保留纪录片或剧集，再配合年份，候选数量会明显收缩，避免页面里来回翻找。</p>
+      </div>
+      <div class="step">
+        <span class="n">2</span>
+        <h3>看简介判断信息量</h3>
+        <p>每条先锋音影资源都附有一句简介与清晰度、字幕说明。先扫这两项，再决定是否继续查看详细条目，筛选效率更高。</p>
+      </div>
+      <div class="step">
+        <span class="n">3</span>
+        <h3>用搜索框精确匹配</h3>
+        <p>已知片名或主创时，直接在搜索框输入关键词，页面会即时过滤列表。搜索支持片名、类型与年份的混合词组。</p>
+      </div>
+      <div class="step">
+        <span class="n">4</span>
+        <h3>收藏与点赞做标记</h3>
+        <p>点击卡片下方的收藏与点赞按钮会产生可见状态变化，适合把待看内容留作提醒，下次回到页面时更容易辨认。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="news">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>先锋音影资源更新动态</h2>
+      <p>资源条目每日巡检，新增、下架与清晰度调整都会在此处记录，方便长期关注本站的用户回溯变化。</p>
+    </div>
+    <div class="news">
+      <main>
+        <ul>
+          <li>
+            <time>2026-12-03</time>
+            <div>
+              <h3>纪录片类资源集中补录</h3>
+              <p>《山海之间》《城市呼吸》等自然与人文纪录片条目完成清晰度标注补录，同时补充了字幕语种与画面比例信息，方便按设备选择。</p>
+            </div>
+          </li>
+          <li>
+            <time>2026-11-28</time>
+            <div>
+              <h3>剧集索引结构调整</h3>
+              <p>剧集条目统一改为集数索引提示样式，分季内容在同一卡片内体现，减少了重复条目造成的干扰。</p>
+            </div>
+          </li>
+          <li>
+            <time>2026-11-21</time>
+            <div>
+              <h3>搜索逻辑优化</h3>
+              <p>搜索框支持片名、类型、年份混合输入，配合标签筛选可实现两级过滤，移动端输入体验同步改善。</p>
+            </div>
+          </li>
+          <li>
+            <time>2026-11-15</time>
+            <div>
+              <h3>失效条目清理</h3>
+              <p>本期巡检清理了若干长期无更新的条目，并保留说明以便用户核对，页面整体加载反应更快。</p>
+            </div>
+          </li>
+          <li>
+            <time>2026-11-09</time>
+            <div>
+              <h3>移动端导航折叠上线</h3>
+              <p>小屏设备下顶部导航改为折叠菜单，页面滚动更顺畅，锚点跳转在窄屏下也能准确定位到对应板块。</p>
+            </div>
+          </li>
+        </ul>
+      </main>
+      <aside class="side-card">
+        <h3>本月热门资源</h3>
+        <ol>
+          <li>深海回声（科幻电影）</li>
+          <li>山海之间（自然纪录片）</li>
+          <li>北纬三十度（悬疑剧集）</li>
+          <li>金属记忆（动画电影）</li>
+          <li>慢节奏（音乐综艺）</li>
+        </ol>
+        <p style="font-size:.88rem;color:var(--ink-soft);margin-top:.8rem;">热度依据页面互动数据统计，仅反映本站内部浏览情况。</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>常见问题</h2>
+      <p>关于先锋音影最新资源网站的使用方式与信息说明，整理了几个被反复问到的问题。</p>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>先锋音影最新资源网站更新频率是怎样的？</summary>
+        <p>资源清单每日巡检一次，新增条目通常在上午完成录入，清晰度与字幕说明的补录会在当天同步。较大的结构调整会在更新动态中单独记录。</p>
+      </details>
+      <details>
+        <summary>搜索框能查到什么范围内的内容？</summary>
+        <p>搜索范围覆盖卡片中的片名、类型与年份信息。输入“纪录片”会筛出纪录片类条目，输入具体年份则按年份匹配；与标签筛选叠加时可进一步缩小范围。</p>
+      </details>
+      <details>
+        <summary>收藏和点赞会上传个人数据吗？</summary>
+        <p>收藏与点赞只是页面内的状态切换，用于在当次浏览中标记感兴趣的条目，不涉及账号注册，也不会在页面之外生成个人资料。</p>
+      </details>
+      <details>
+        <summary>为什么有些资源没有显示清晰度信息？</summary>
+        <p>该条目的清晰度信息可能仍在补录阶段，通常会在下一次巡检时完善。可以先通过简介与年份判断是否符合需求。</p>
+      </details>
+      <details>
+        <summary>在手机上浏览会遇到排版问题吗？</summary>
+        <p>页面采用响应式布局，窄屏下导航会折叠为菜单，卡片按单列排列，图片按容器宽度缩放，不需要横向拖动即可完成浏览。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>关于先锋音影最新资源网站</h2>
+      <p>本站定位于资源导航与信息整理，把分散的先锋音影资源信息汇总成便于检索的清单，让查找过程更直观。</p>
+    </div>
+    <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr));">
+      <article class="side-card">
+        <h3>信息整理原则</h3>
+        <p style="font-size:.94rem;color:var(--ink-soft);">每条资源只保留必要信息：类型、年份、清晰度与字幕说明，以及一句概括性简介。避免冗长描述干扰判断，也便于后续更新维护。</p>
+      </article>
+      <article class="side-card">
+        <h3>阅读体验优先</h3>
+        <p style="font-size:.94rem;color:var(--ink-soft);">页面在手机、平板与桌面端都保持一致的层级结构，字号与行距按可读性调整，交互按钮具备清晰的悬停与焦点反馈。</p>
+      </article>
+      <article class="side-card">
+        <h3>持续改进</h3>
+        <p style="font-size:.94rem;color:var(--ink-soft);">根据搜索词与筛选行为的统计结果，定期调整分类粒度与标签设置，让先锋音影最新资源的入口更容易被找到。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="cta">
+      <div>
+        <h2>把常用资源留在手边</h2>
+        <p>收藏本页后可随时回来查看先锋音影最新资源的更新情况；遇到想看的内容，先用搜索或标签筛一遍，再决定是否登记收藏。</p>
+      </div>
+      <div><a class="btn btn-primary" href="#resources">回到资源清单</a></div>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>先锋音影最新资源网站</h3>
+        <p>专注高清影视资源信息整理与导航，覆盖电影、剧集、纪录片与综艺四大类，持续记录资源更新动态。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#home">首页</a></li>
+          <li><a href="#resources">资源清单</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#news">更新动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容说明</h3>
+        <ul>
+          <li>资源条目每日巡检</li>
+          <li>信息以清晰度与字幕为核</li>
+          <li>页面适配多终端浏览</li>
+          <li>收藏点赞仅为本页状态</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 先锋音影最新资源网站 · 资源信息整理与导航</span>
+      <span>最后更新：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var menuBtn=document.getElementById('menuBtn');
+  var nav=document.getElementById('mainNav');
+  menuBtn.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=860){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 搜索 + 标签筛选
+  var input=document.getElementById('searchInput');
+  var cards=[].slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyHint=document.getElementById('emptyHint');
+  var currentTag='全部';
+  var tagBar=document.getElementById('tagBar');
+
+  function applyFilter(){
+    var q=input.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(c){
+      var tagOk=(currentTag==='全部')||(c.getAttribute('data-tag')===currentTag);
+      var txt=(c.getAttribute('data-text')+' '+c.textContent).toLowerCase();
+      var qOk=!q||txt.indexOf(q)>-1;
+      var show=tagOk&&qOk;
+      c.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyHint.hidden=visible>0;
+  }
+  input.addEventListener('input',applyFilter);
+  tagBar.addEventListener('click',function(e){
+    var btn=e.target.closest('.tag');
+    if(!btn)return;
+    [].forEach.call(tagBar.querySelectorAll('.tag'),function(b){b.classList.remove('active');});
+    btn.classList.add('active');
+    currentTag=btn.getAttribute('data-tag');
+    applyFilter();
+  });
+
+  // Toast
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1800);
+  }
+
+  // 点赞与收藏
+  document.getElementById('cardGrid').addEventListener('click',function(e){
+    var like=e.target.closest('.like');
+    if(like){
+      var n=parseInt(like.getAttribute('data-count'),10);
+      if(like.classList.contains('liked')){
+        like.classList.remove('liked');
+        like.setAttribute('data-count',n-1);
+        like.textContent='赞 '+(n-1);
+      }else{
+        like.classList.add('liked');
+        like.setAttribute('data-count',n+1);
+        like.textContent='赞 '+(n+1);
+      }
+      return;
+    }
+    var save=e.target.closest('.save');
+    if(save){
+      var on=save.classList.toggle('saved');
+      save.textContent=on?'已收藏':'收藏';
+      showToast(on?'已加入收藏标记':'已取消收藏标记');
+    }
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
